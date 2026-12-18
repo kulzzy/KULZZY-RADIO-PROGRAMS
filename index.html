@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Global Programmes - Kulzzy Radio Network</title>
+
+<style>
+*{
+    box-sizing:border-box;
+}
+
+html,body{
+    margin:0;
+    padding:0;
+    width:100%;
+    min-height:100%;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#06152f;
+    color:#fff;
+}
+
+#kulzzy-programs-page{
+    width:100%;
+    overflow:hidden;
+}
+
+/* HEADER */
+
+.kulzzy-programs-header{
+    padding:30px 15px;
+    text-align:center;
+    background:linear-gradient(135deg,#071a3d,#0b2b5c,#071a3d);
+    border-bottom:3px solid #f5c542;
+}
+
+.kulzzy-programs-header h1{
+    margin:0;
+    color:#f5c542;
+    font-size:29px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.kulzzy-programs-header p{
+    margin:10px 0 0;
+    font-size:14px;
+    line-height:1.7;
+}
+
+/* WORLD CLOCK */
+
+.kulzzy-world-clock{
+    margin:18px auto 0;
+    padding:12px 18px;
+    max-width:300px;
+    background:rgba(0,0,0,.22);
+    border:1px solid rgba(245,197,66,.45);
+    border-radius:10px;
+}
+
+.kulzzy-world-clock span{
+    display:block;
+    color:#f5c542;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+}
+
+.kulzzy-world-clock strong{
+    display:block;
+    margin-top:5px;
+    font-size:23px;
+    letter-spacing:2px;
+}
+
+/* CONTENT */
+
+.kulzzy-programs-content{
+    width:100%;
+    max-width:850px;
+    margin:auto;
+    padding:23px 13px 35px;
+}
+
+/* INTRO */
+
+.kulzzy-programs-intro{
+    margin-bottom:25px;
+    padding:19px;
+    background:#0b1f43;
+    border:1px solid rgba(245,197,66,.4);
+    border-radius:13px;
+    text-align:center;
+}
+
+.kulzzy-programs-intro h2{
+    margin:0 0 9px;
+    color:#f5c542;
+    font-size:21px;
+}
+
+.kulzzy-programs-intro p{
+    margin:0;
+    font-size:14px;
+    line-height:1.8;
+}
+
+/* PROGRAM CARD */
+
+.kulzzy-program-card{
+    margin-bottom:25px;
+    background:#0b1f43;
+    border:1px solid rgba(245,197,66,.55);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+
+/* IMAGE */
+
+.kulzzy-program-image{
+    width:100%;
+    height:230px;
+    overflow:hidden;
+    background:#10264d;
+}
+
+.kulzzy-program-image img{
+    width:100%;
+    height:100%;
+    display:block;
+    object-fit:cover;
+}
+
+/* DETAILS */
+
+.kulzzy-program-details{
+    padding:21px 19px 23px;
+}
+
+.kulzzy-program-time{
+    display:inline-block;
+    margin-bottom:13px;
+    padding:8px 13px;
+    background:#f5c542;
+    color:#06152f;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:900;
+}
+
+.kulzzy-program-details h2{
+    margin:0 0 12px;
+    color:#f5c542;
+    font-size:24px;
+    line-height:1.4;
+}
+
+.kulzzy-program-details p{
+    margin:0 0 17px;
+    color:#fff;
+    font-size:14px;
+    line-height:1.85;
+}
+
+/* SECTION LABEL */
+
+.kulzzy-section-label{
+    margin:19px 0 11px;
+    color:#f5c542;
+    font-size:14px;
+    font-weight:900;
+    letter-spacing:.5px;
+}
+
+/* SERVICES */
+
+.kulzzy-services{
+    margin:0;
+    padding:0;
+    list-style:none;
+}
+
+.kulzzy-services li{
+    margin:9px 0;
+    padding:11px 13px;
+    background:#071936;
+    border-left:3px solid #f5c542;
+    border-radius:5px;
+    color:#fff;
+    font-size:14px;
+    line-height:1.5;
+}
+
+/* WORLD MESSAGE */
+
+.kulzzy-global-message{
+    margin-top:17px;
+    padding:16px;
+    text-align:center;
+    background:rgba(245,197,66,.09);
+    border:1px solid rgba(245,197,66,.4);
+    border-radius:9px;
+}
+
+.kulzzy-global-message strong{
+    display:block;
+    margin-bottom:7px;
+    color:#f5c542;
+    font-size:15px;
+}
+
+.kulzzy-global-message p{
+    margin:0;
+    font-size:13px;
+    line-height:1.8;
+}
+
+/* WORLD TIME NOTE */
+
+.kulzzy-time-note{
+    margin-top:15px;
+    text-align:center;
+    color:#d8ddeb;
+    font-size:12px;
+    line-height:1.7;
+}
+
+/* FOOTER */
+
+.kulzzy-programs-footer{
+    padding:23px 15px;
+    text-align:center;
+    background:#041027;
+    border-top:2px solid #f5c542;
+}
+
+.kulzzy-programs-footer strong{
+    display:block;
+    margin-bottom:7px;
+    color:#f5c542;
+    font-size:17px;
+}
+
+.kulzzy-programs-footer span{
+    font-size:13px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+    .kulzzy-programs-header h1{
+        font-size:25px;
+    }
+
+    .kulzzy-program-image{
+        height:195px;
+    }
+
+    .kulzzy-program-details{
+        padding:18px 15px 21px;
+    }
+
+    .kulzzy-program-details h2{
+        font-size:21px;
+    }
+
+    .kulzzy-programs-content{
+        padding:18px 10px 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="kulzzy-programs-page">
+
+    <!-- HEADER -->
+
+    <header class="kulzzy-programs-header">
+
+        <h1>OUR GLOBAL PROGRAMMES</h1>
+
+        <p>
+            Celebrating Lives, Connecting Dreams
+            and Giving Every Voice a Place in the Universe.
+        </p>
+
+        <div class="kulzzy-world-clock">
+            <span>LIVE WORLD TIME (UTC)</span>
+            <strong id="kulzzyWorldClock">00:00:00</strong>
+        </div>
+
+    </header>
+
+
+    <main class="kulzzy-programs-content">
+
+        <!-- INTRODUCTION -->
+
+        <div class="kulzzy-programs-intro">
+
+            <h2>Two Signature Global Programmes</h2>
+
+            <p>
+                From celebrating life's beautiful moments
+                to broadcasting the hopes and dreams of citizens
+                across the world, Kulzzy Radio brings the world
+                together through the power of announcements.
+            </p>
+
+        </div>
+
+
+        <!-- PROGRAMME 1 -->
+
+        <section class="kulzzy-program-card">
+
+            <div class="kulzzy-program-image">
+
+                <img
+                    src="https://images.pexels.com/photos/5538024/pexels-photo-5538024.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    alt="Celebration and happy moments"
+                >
+
+            </div>
+
+            <div class="kulzzy-program-details">
+
+                <div class="kulzzy-program-time">
+                    12:00 AM – 6:00 PM | WORLD TIME (UTC)
+                </div>
+
+                <h2>HOUR OF CELEBRATIONS ANNOUNCEMENT</h2>
+
+                <p>
+                    Every life deserves to be celebrated.
+                    This signature programme is dedicated
+                    to recognising special people, unforgettable
+                    milestones and beautiful moments worth sharing.
+
+                    We bring your celebrations to the world
+                    through special announcements on Kulzzy Radio.
+                </p>
+
+                <div class="kulzzy-section-label">
+                    CELEBRATIONS WE ANNOUNCE
+                </div>
+
+                <ul class="kulzzy-services">
+
+                    <li>Birthday Celebrations</li>
+
+                    <li>Wedding Anniversaries</li>
+
+                    <li>Wedding and Engagement Celebrations</li>
+
+                    <li>Graduation Celebrations</li>
+
+                    <li>Naming and Child Dedication Ceremonies</li>
+
+                    <li>Housewarming Celebrations</li>
+
+                    <li>Retirement Celebrations</li>
+
+                    <li>Career Promotions and Achievements</li>
+
+                    <li>Business Opening and Anniversary Celebrations</li>
+
+                    <li>Personal and Professional Milestones</li>
+
+                    <li>Family and Friendship Celebrations</li>
+
+                    <li>Cultural and Festival Celebrations</li>
+
+                    <li>Special Appreciation and Recognition</li>
+
+                </ul>
+
+                <div class="kulzzy-global-message">
+
+                    <strong>YOUR MOMENT. YOUR CELEBRATION. OUR AIRWAVES.</strong>
+
+                    <p>
+                        Let the world know who you are celebrating.
+                        Every special moment deserves recognition.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROGRAMME 2 -->
+
+        <section class="kulzzy-program-card">
+
+            <div class="kulzzy-program-image">
+
+                <img
+                    src="https://images.pexels.com/photos/5965896/pexels-photo-5965896.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    alt="Global citizen sharing wishes"
+                >
+
+            </div>
+
+            <div class="kulzzy-program-details">
+
+                <div class="kulzzy-program-time">
+                    6:00 PM – 12:00 AM | WORLD TIME (UTC)
+                </div>
+
+                <h2>GLOBAL WISHES ANNOUNCEMENTS</h2>
+
+                <p>
+                    The world is full of dreams, hopes and beautiful
+                    wishes waiting to be heard.
+
+                    Global Wishes Announcements is a special
+                    international programme dedicated to broadcasting
+                    the wishes of citizens from different countries
+                    and cultures to the universe.
+
+                    Your voice matters. Your dreams matter.
+                    Let your wishes travel beyond borders.
+                </p>
+
+                <div class="kulzzy-section-label">
+                    WISHES WE BROADCAST
+                </div>
+
+                <ul class="kulzzy-services">
+
+                    <li>Personal Dreams and Life Aspirations</li>
+
+                    <li>Prayers and Goodwill Wishes</li>
+
+                    <li>Love and Relationship Wishes</li>
+
+                    <li>Family and Friendship Wishes</li>
+
+                    <li>Peace and Unity Wishes</li>
+
+                    <li>Success and Career Aspirations</li>
+
+                    <li>Business and Financial Dreams</li>
+
+                    <li>Health, Happiness and Long Life Wishes</li>
+
+                    <li>Educational and Academic Aspirations</li>
+
+                    <li>Wishes for Communities and Nations</li>
+
+                    <li>Hopes for a Better World</li>
+
+                </ul>
+
+                <div class="kulzzy-global-message">
+
+                    <strong>ONE WORLD. MILLIONS OF DREAMS. WISHES WITHOUT BORDERS.</strong>
+
+                    <p>
+                        From one citizen to the entire universe,
+                        your wishes deserve to be heard.
+                        Let Kulzzy Radio take your dreams around the world.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <div class="kulzzy-time-note">
+
+            All programme schedules are displayed in
+            Coordinated Universal Time (UTC), the international
+            world-time reference.
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="kulzzy-programs-footer">
+
+        <strong>KULZZY RADIO NETWORK</strong>
+
+        <span>Celebrating Lives Everyday</span>
+
+    </footer>
+
+</div>
+
+
+<!-- LIVE WORLD CLOCK -->
+
+<script>
+
+function updateKulzzyWorldClock(){
+
+    const now = new Date();
+
+    const worldTime = now.toLocaleTimeString(
+        "en-GB",
+        {
+            timeZone:"UTC",
+            hour:"2-digit",
+            minute:"2-digit",
+            second:"2-digit",
+            hour12:false
+        }
+    );
+
+    document.getElementById("kulzzyWorldClock")
+        .textContent = worldTime;
+
+}
+
+updateKulzzyWorldClock();
+
+setInterval(updateKulzzyWorldClock,1000);
+
+</script>
+
+</body>
+</html>
